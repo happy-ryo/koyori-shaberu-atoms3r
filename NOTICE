@@ -1,0 +1,9 @@
+koyori-shaberu-atoms3r
+Copyright 2026 happy-ryo
+
+src/main.cpp は Koyori-TTS Nano (https://github.com/yossy79/Koyori-TTS-Nano, Apache-2.0,
+yossy and Koyori-TTS Nano contributors) の mcu/esp32s3/examples/SerialEcho/main.cpp を元に改変したものです。
+変更点: 音声出力を ES8311 の直接設定と I2S に置き換え、傾きの読み上げ・おみくじ・画面表示を追加。
+
+音声合成エンジンと音声モデル（つくよみちゃんモデル）はこのリポジトリに含みません。
+ビルド時に上記リポジトリから取得され、Koyori Model License 1.0 と音声利用条件が適用されます。
